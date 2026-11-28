@@ -493,12 +493,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://casadafilo.com.br/produtos/escorredor-de-loucas-duplo-em-metal.html</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://casadafilo.com.br/produtos/roupinha-pet-panda-branca-para-caes-e-gatos.html</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -596,12 +590,6 @@
   </url>
   <url>
     <loc>https://casadafilo.com.br/produtos/espelho-decorativo-redondo-33-cm-champagne.html</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casadafilo.com.br/produtos/fruteira-de-mesa-2-andares-aramada-preta-com-alca.html</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -931,7 +919,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://casadafilo.com.br/produtos/escorredor-de-loucas-duplo-em-metal.html</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://casadafilo.com.br/produtos/escova-sanitaria-com-suporte-em-inox.html</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://casadafilo.com.br/produtos/fruteira-de-mesa-2-andares-aramada-preta-com-alca.html</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
