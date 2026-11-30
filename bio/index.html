@@ -34,6 +34,23 @@ a{color:inherit;text-decoration:none}
 .natal h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:29px;line-height:1.05}
 .natal span.b{display:inline-block;margin-top:11px;font-weight:700;font-size:13.5px;letter-spacing:.4px;background:#fff;color:var(--verde);padding:9px 17px;border-radius:30px}
 
+/* grupo VIP (30/11/2026, pedido do Alexandre): convite para o grupo de WhatsApp "Filó VIP" */
+.vip{display:block;position:relative;margin:16px 18px 0;padding:22px 20px 20px;border-radius:20px;overflow:hidden;color:#fff;background:linear-gradient(150deg,#46553A 0%,#3A4630 55%,#2F3A27 100%);border:1px solid rgba(199,162,90,.55);box-shadow:0 12px 26px rgba(58,70,48,.24);text-align:center}
+.vip::before{content:"";position:absolute;inset:7px;border:1px solid rgba(199,162,90,.35);border-radius:15px;pointer-events:none}
+.vip .ramo{position:absolute;width:92px;height:92px;opacity:.22;color:#E9D9B0}
+.vip .ramo.e{top:-14px;left:-18px;transform:rotate(-18deg)}
+.vip .ramo.d{bottom:-16px;right:-20px;transform:rotate(160deg)}
+.vip .ramo svg{width:100%;height:100%;fill:currentColor}
+.vip .lugar{position:relative;display:inline-flex;align-items:center;gap:6px;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;font-weight:700;color:#E9D9B0}
+.vip .lugar::before,.vip .lugar::after{content:"";width:18px;height:1px;background:var(--ouro);opacity:.7}
+.vip h2{position:relative;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:31px;line-height:1.05;margin-top:9px}
+.vip h2 em{font-style:italic;color:#E9D9B0}
+.vip p{position:relative;font-size:13.5px;line-height:1.5;color:#DCD5C3;margin:9px auto 0;max-width:30ch}
+.vip .b{position:relative;display:inline-flex;align-items:center;gap:8px;margin-top:15px;font-weight:700;font-size:13.5px;letter-spacing:.3px;background:var(--ouro);color:#2d2a20;padding:11px 20px;border-radius:30px;box-shadow:0 4px 12px rgba(0,0,0,.18);transition:transform .15s}
+.vip .b svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.vip:hover .b,.vip:focus-visible .b{transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){.vip .b{transition:none}}
+
 /* botões */
 .lista{padding:18px 18px 0;display:grid;gap:11px}
 .btn{display:flex;align-items:center;gap:14px;background:var(--papel);border:1px solid var(--fio);border-radius:16px;padding:14px 16px;box-shadow:0 2px 0 rgba(199,162,90,.18);transition:transform .15s,box-shadow .15s}
@@ -95,6 +112,15 @@ a{color:inherit;text-decoration:none}
       <h2>A mesa de Natal<br>começa aqui</h2>
       <span class="b">Ver a mesa posta →</span>
     </div>
+  </a>
+
+  <!-- GRUPO VIP: convite para o grupo de WhatsApp "Filó VIP" de Campo Grande (link dado pelo Alexandre em 30/11/2026). -->
+  <a class="vip entra" href="https://chat.whatsapp.com/GYfeVaJIZh4EVXSLljp1Nj" target="_blank" rel="noopener">
+    <span class="ramo e"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 60C31 44 30 30 34 6c1 0 2 .3 2 1-3 21-2 36-1 53z"/><path d="M33 46c-8-1-14-6-16-13 7 0 14 5 16 13z"/><path d="M34 34c7-2 12-7 13-14-7 1-12 6-13 14z"/><path d="M33 24c-6-1-10-5-11-11 6 0 10 4 11 11z"/><path d="M35 15c4-2 7-5 8-10-5 1-8 4-8 10z"/></svg></span><span class="ramo d"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 60C31 44 30 30 34 6c1 0 2 .3 2 1-3 21-2 36-1 53z"/><path d="M33 46c-8-1-14-6-16-13 7 0 14 5 16 13z"/><path d="M34 34c7-2 12-7 13-14-7 1-12 6-13 14z"/><path d="M33 24c-6-1-10-5-11-11 6 0 10 4 11 11z"/><path d="M35 15c4-2 7-5 8-10-5 1-8 4-8 10z"/></svg></span>
+    <span class="lugar">Campo Grande · MS</span>
+    <h2>Grupo VIP <em>da Filó</em></h2>
+    <p>Quem está no grupo recebe primeiro as peças de pronta-entrega.</p>
+    <span class="b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 18.8z"/></svg>Entrar no grupo no WhatsApp</span>
   </a>
 
   <nav class="lista" aria-label="Links da Casa da Filó">
