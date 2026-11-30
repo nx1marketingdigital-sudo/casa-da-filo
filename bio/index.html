@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa da Filó — Sua casa mais bonita de viver</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Decoração, mesa posta e peças para a casa. Entre no site, veja as promoções e fale com a Casa da Filó.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#3A4630;--terra:#C77A5A;--ouro:#C7A25A;--fundo:#F7F6F2;--papel:#FDFCF9;--suave:#E7DDD0;--tinta:#3A382F;--fio:#E3DCCE;--mudo:#8A7A62}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Lato,-apple-system,Helvetica,Arial,sans-serif;color:var(--tinta);background:var(--suave);background-image:radial-gradient(circle at 20% 0%,#F1E8DB 0,transparent 55%),radial-gradient(circle at 90% 100%,#E2D6C4 0,transparent 50%);min-height:100vh}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.pagina{max-width:460px;margin:0 auto;background:var(--fundo);min-height:100vh;box-shadow:0 0 60px rgba(58,70,48,.12);padding-bottom:28px}
+a{color:inherit;text-decoration:none}
+
+/* topo */
+.topo{padding:34px 24px 6px;text-align:center}
+.logo{width:74px;height:auto;display:block;margin:0 auto 10px}
+.topo h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:34px;letter-spacing:.5px;color:var(--verde);line-height:1.05}
+.topo p{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:19px;color:var(--mudo);margin-top:6px}
+.fio{width:46px;height:2px;background:var(--ouro);margin:16px auto 0;border-radius:2px}
+
+/* destaque natal */
+.natal{display:block;position:relative;margin:20px 18px 0;border-radius:20px;overflow:hidden;box-shadow:0 14px 30px rgba(58,70,48,.22);aspect-ratio:4/3.3}
+.natal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.natal::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,38,24,0) 35%,rgba(30,38,24,.82) 100%)}
+.natal .txt{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:18px 20px 20px;color:#fff}
+.selo{display:inline-block;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;font-weight:700;background:var(--ouro);color:#2d2a20;padding:5px 11px;border-radius:30px;margin-bottom:9px}
+.natal h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:29px;line-height:1.05}
+.natal span.b{display:inline-block;margin-top:11px;font-weight:700;font-size:13.5px;letter-spacing:.4px;background:#fff;color:var(--verde);padding:9px 17px;border-radius:30px}
+
+/* botões */
+.lista{padding:18px 18px 0;display:grid;gap:11px}
+.btn{display:flex;align-items:center;gap:14px;background:var(--papel);border:1px solid var(--fio);border-radius:16px;padding:14px 16px;box-shadow:0 2px 0 rgba(199,162,90,.18);transition:transform .15s,box-shadow .15s}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 8px 18px rgba(58,70,48,.14)}
+.btn .ic{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--verde);color:#fff}
+.btn .ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn .t{flex:1;min-width:0}
+.btn .t b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:21px;font-weight:600;color:var(--verde);line-height:1.1}
+.btn .t small{display:block;font-size:12.5px;color:var(--mudo);margin-top:2px}
+.btn .seta{color:var(--ouro);font-size:20px}
+.btn.zap .ic{background:#4E7A4B}
+.btn.principal{background:var(--verde);border-color:var(--verde)}
+.btn.principal .ic{background:var(--ouro);color:#2d2a20}
+.btn.principal .t b{color:#fff}.btn.principal .t small{color:#d9d3c2}.btn.principal .seta{color:var(--ouro)}
+
+/* vasos */
+.sec{padding:30px 18px 0}
+.sec h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:27px;color:var(--verde);text-align:center;line-height:1.1}
+.sec .sub{text-align:center;font-size:13.5px;color:var(--mudo);margin:6px 8px 16px}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vaso{display:block;background:var(--papel);border:1px solid var(--fio);border-radius:16px;overflow:hidden;position:relative}
+.vaso img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.vaso .tag{position:absolute;top:9px;left:9px;background:var(--terra);color:#fff;font-size:10px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:4px 9px;border-radius:20px}
+.vaso .n{padding:10px 12px 12px}
+.vaso .n b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;font-weight:600;color:var(--verde);line-height:1.1}
+.vaso .n small{font-size:12px;color:var(--mudo)}
+.vaso .n em{display:block;margin-top:6px;font-style:normal;font-size:12px;font-weight:700;color:var(--terra)}
+.todos{display:block;text-align:center;margin-top:14px;font-weight:700;font-size:13.5px;color:var(--verde);border:1.5px solid var(--verde);border-radius:30px;padding:11px}
+
+/* frete */
+.faixa{margin:26px 18px 0;background:var(--papel);border:1px dashed var(--ouro);border-radius:16px;padding:15px 18px;text-align:center}
+.faixa b{font-family:'Cormorant Garamond',Georgia,serif;font-size:21px;color:var(--verde);font-weight:600}
+.faixa p{font-size:13px;color:var(--mudo);margin-top:3px}
+
+/* rodapé */
+.rod{text-align:center;padding:30px 24px 0;color:var(--mudo)}
+.rod .serif{font-style:italic;font-size:18px;color:var(--verde)}
+.rod p{font-size:11.5px;margin-top:8px;letter-spacing:.3px}
+.entra{animation:e .6s both}
+@keyframes e{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.entra{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<main class="pagina">
+
+  <header class="topo entra">
+    <img class="logo" src="logo.svg" alt="Casa da Filó">
+    <h1>Casa da Filó</h1>
+    <p>Sua casa mais bonita de viver.</p>
+    <div class="fio"></div>
+  </header>
+
+  <!-- DESTAQUE: Natal. Cena da mesa de Natal (versão 2, a que ela pediu em 27/11). Sem preço, sem desconto. -->
+  <a class="natal entra" href="https://casadafilo.com.br/produtos/?tipo=mesa-posta&utm_source=instagram&utm_medium=bio&utm_campaign=organico-nov26-loja">
+    <img src="f/natal.jpg" alt="Mesa de Natal posta, com velas, taças e árvore iluminada ao fundo">
+    <div class="txt">
+      <span class="selo">Natal</span>
+      <h2>A mesa de Natal<br>começa aqui</h2>
+      <span class="b">Ver a mesa posta →</span>
+    </div>
+  </a>
+
+  <nav class="lista" aria-label="Links da Casa da Filó">
+    <a class="btn principal entra" href="https://casadafilo.com.br/?utm_source=instagram&utm_medium=bio&utm_campaign=organico-nov26-loja">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+      <span class="t"><b>Entrar na loja</b><small>Todas as peças para a sua casa</small></span><span class="seta">›</span>
+    </a>
+    <a class="btn zap entra" href="https://wa.me/5567982080247?text=Ol%C3%A1%2C%20Casa%20da%20Fil%C3%B3%21%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20produtos.">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 18.8z"/><path d="M9 9.5c.3 2.4 2.6 4.7 5 5l1.2-1.2-1.8-1-.9.7c-.8-.3-1.6-1.100-1.900-1.900l.7-.9-1-1.800z"/></svg></span>
+      <span class="t"><b>Fale com a gente</b><small>Tire dúvidas pelo WhatsApp</small></span><span class="seta">›</span>
+    </a>
+    <a class="btn entra" href="https://www.instagram.com/casadafilo_oficial/">
+      <span class="ic"><svg viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg></span>
+      <span class="t"><b>Instagram</b><small>@casadafilo_oficial</small></span><span class="seta">›</span>
+    </a>
+    <a class="btn entra" href="https://www.facebook.com/people/Casa-da-Fil%C3%B3/61594202706759/">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M14 21v-8h2.600l.4-3h-3V8.200c0-.9.3-1.500 1.600-1.500H17V4.100C16.700 4 15.800 4 14.800 4 12.500 4 11 5.300 11 7.800V10H8.500v3H11v8z"/></svg></span>
+      <span class="t"><b>Facebook</b><small>Casa da Filó</small></span><span class="seta">›</span>
+    </a>
+    <a class="btn entra" href="https://casadafilo.com.br/nossa-historia.html?utm_source=instagram&utm_medium=bio&utm_campaign=organico-nov26">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.400-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 10c0 5.600-7 10-7 10z"/></svg></span>
+      <span class="t"><b>Nossa história</b><small>Quem está por trás da Filó</small></span><span class="seta">›</span>
+    </a>
+  </nav>
+
+  <!-- PROMOÇÃO: os 4 vasos 3D. SEM PREÇO de propósito: o valor (R$ 59,90 ou R$ 89,90) ainda está sendo confirmado pela Lili. -->
+  <section class="sec" id="vasos">
+    <h3>Vasos 3D em promoção</h3>
+    <p class="sub">Peças com relevo, feitas para dar vida a uma estante, uma mesa ou um canto da casa.</p>
+    <div class="grade">
+      <a class="vaso" href="https://casadafilo.com.br/produtos/vaso-decorativo-canelado-terracota.html?utm_source=instagram&utm_medium=bio&utm_campaign=organico-nov26-loja">
+        <img src="f/v-canelado.jpg" alt="Vaso 3D canelado terracota com tulipas brancas" loading="lazy">
+        <span class="tag">Promoção</span>
+        <div class="n"><b>Canelado</b><small>Terracota</small><em>Ver o vaso →</em></div>
+      </a>
+      <a class="vaso" href="https://casadafilo.com.br/produtos/vaso-decorativo-diamante-terracota.html?utm_source=instagram&utm_medium=bio&utm_campaign=organico-nov26-loja">
+        <img src="f/v-diamante.jpg" alt="Vaso 3D diamante terracota com flores do campo" loading="lazy">
+        <span class="tag">Promoção</span>
+        <div class="n"><b>Diamante</b><small>Terracota</small><em>Ver o vaso →</em></div>
+      </a>
+      <a class="vaso" href="https://casadafilo.com.br/produtos/vaso-decorativo-espiral-verde-salvia.html?utm_source=instagram&utm_medium=bio&utm_campaign=organico-nov26-loja">
+        <img src="f/v-espiral.jpg" alt="Vaso 3D espiral verde sálvia com lírios" loading="lazy">
+        <span class="tag">Promoção</span>
+        <div class="n"><b>Espiral</b><small>Verde sálvia</small><em>Ver o vaso →</em></div>
+      </a>
+      <a class="vaso" href="https://casadafilo.com.br/produtos/vaso-decorativo-onda-verde-escuro.html?utm_source=instagram&utm_medium=bio&utm_campaign=organico-nov26-loja">
+        <img src="f/v-onda.jpg" alt="Vaso 3D onda verde escuro com ramos" loading="lazy">
+        <span class="tag">Promoção</span>
+        <div class="n"><b>Onda</b><small>Verde escuro</small><em>Ver o vaso →</em></div>
+      </a>
+    </div>
+    <a class="todos" href="https://casadafilo.com.br/produtos/?amb=decoracao&utm_source=instagram&utm_medium=bio&utm_campaign=organico-nov26-loja">Ver toda a decoração</a>
+  </section>
+
+  <div class="faixa">
+    <b>Frete grátis em compras maiores</b>
+    <p>Compras a partir de R$ 399 têm frete grátis até R$ 45, no envio mais barato.</p>
+  </div>
+
+  <footer class="rod">
+    <div class="serif">Entre devagar. Descubra a casa no seu ritmo.</div>
+    <p>CASA DA FILÓ · casadafilo.com.br</p>
+  </footer>
+
+</main>
+</body>
+</html>
