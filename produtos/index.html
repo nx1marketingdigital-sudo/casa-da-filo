@@ -221,7 +221,7 @@ table.esp td{font-weight:700}
 .lst-cab{margin:26px 0 18px}
 .lst-cab h1{font-family:var(--serif);font-size:38px;font-weight:500;margin:0 0 6px}
 .lst-cab p{margin:0;color:var(--ink-2);font-size:15px}
-.filtros{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px;align-items:end;
+.filtros{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:14px;align-items:end;
   background:var(--paper);border:1px solid var(--hair);border-radius:14px;padding:18px 20px;margin-bottom:8px}
 .campo label{display:block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
   color:#7C7767;margin-bottom:7px}
@@ -416,6 +416,15 @@ table.esp td{font-weight:700}
       <select id="categoria"><option value="todos">Todas as categorias</option><option value="tipo:presentes-de-natal">Presentes de Natal (13)</option><option value="tipo:mesa-posta">Mesa Posta (78)</option><option value="tipo:cozinha">Cozinha (97)</option><option value="tipo:decoracao">Decoração (12)</option><option value="tipo:organizacao">Organização (26)</option><option value="tipo:iluminacao">Iluminação (3)</option><option value="amb:sala" hidden>Sala</option><option value="amb:cozinha" hidden>Cozinha</option><option value="amb:quarto" hidden>Quarto</option><option value="amb:banheiro" hidden>Banheiro</option><option value="amb:escritorio" hidden>Escritório</option><option value="amb:lavanderia" hidden>Lavanderia</option><option value="amb:varanda" hidden>Varanda</option><option value="amb:pet" hidden>Cantinho Pet</option></select>
     </div>
     <div class="campo sel">
+      <label for="faixa">Preço</label>
+      <select id="faixa">
+        <option value="0">Qualquer preço</option>
+        <option value="59">Até R$ 59</option>
+        <option value="99">Até R$ 99</option>
+        <option value="199">Até R$ 199</option>
+      </select>
+    </div>
+    <div class="campo sel">
       <label for="ordem">Ordenar por</label>
       <select id="ordem">
         <option value="destaque">Em destaque</option>
@@ -479,6 +488,7 @@ const conta  = document.getElementById("conta");
 const busca  = document.getElementById("busca");
 const categ  = document.getElementById("categoria");
 const ordem  = document.getElementById("ordem");
+const faixa  = document.getElementById("faixa");
 const cards  = [...grade.children];
 
 /* tira acento para "ceramica" achar "cerâmica" */
@@ -494,7 +504,10 @@ function aplica() {
   cards.forEach(c => {
     const casaNome = !termo || simples(c.dataset.nome).includes(termo);
     const casaAmb  = amb === "todos" || (c.dataset[campo] || "").split(" ").includes(valor);
-    const mostra   = casaNome && casaAmb;
+    /* faixa de preço: "até R$ N" vale pelo preço de venda do cartão (data-preco) */
+    const teto     = +faixa.value;
+    const casaPreco = !teto || (+c.dataset.preco) <= teto;
+    const mostra   = casaNome && casaAmb && casaPreco;
     c.hidden = !mostra;
     if (mostra) visiveis++;
   });
@@ -511,14 +524,14 @@ function aplica() {
   vazio.hidden = visiveis > 0;
   conta.textContent = visiveis === 0 ? ""
     : visiveis === 1 ? "1 peça" : visiveis + " peças";
-  if (visiveis > 0 && (termo || amb !== "todos")) {
+  if (visiveis > 0 && (termo || amb !== "todos" || +faixa.value)) {
     conta.textContent += " de " + cards.length;
   }
 }
 
-[busca, categ, ordem].forEach(e => e.addEventListener("input", aplica));
+[busca, categ, ordem, faixa].forEach(e => e.addEventListener("input", aplica));
 document.getElementById("limpar").onclick = () => {
-  busca.value = ""; categ.value = "todos"; aplica(); busca.focus();
+  busca.value = ""; categ.value = "todos"; faixa.value = "0"; aplica(); busca.focus();
 };
 
 /* o menu pede um tipo (produtos/?tipo=mesa-posta); link antigo pede um cômodo
@@ -527,6 +540,18 @@ const qs = new URLSearchParams(location.search);
 const pedido = qs.get("tipo") ? "tipo:" + qs.get("tipo")
              : qs.get("amb")  ? "amb:"  + qs.get("amb") : "";
 if (pedido && [...categ.options].some(o => o.value === pedido)) categ.value = pedido;
+
+/* produtos/?ate=99 abre a lista só com as peças de até R$ 99 (os blocos
+   "Presentes até R$ …" da home usam isto); combina com ?tipo= */
+const ate = parseInt(qs.get("ate"), 10);
+if (ate > 0) {
+  if (![...faixa.options].some(o => +o.value === ate)) {
+    const o = document.createElement("option");
+    o.value = String(ate); o.textContent = "Até R$ " + ate;
+    faixa.appendChild(o);
+  }
+  faixa.value = String(ate);
+}
 
 aplica();
 </script>
