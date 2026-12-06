@@ -489,6 +489,8 @@ const busca  = document.getElementById("busca");
 const categ  = document.getElementById("categoria");
 const ordem  = document.getElementById("ordem");
 const faixa  = document.getElementById("faixa");
+/* ?tipos=mesa-posta,decoracao: restringe a lista a vários tipos de uma vez (blocos "Presentes até R$ …" da home). Some ao trocar a categoria ou limpar. */
+let tiposPedidos = [];
 const cards  = [...grade.children];
 
 /* tira acento para "ceramica" achar "cerâmica" */
@@ -507,7 +509,8 @@ function aplica() {
     /* faixa de preço: "até R$ N" vale pelo preço de venda do cartão (data-preco) */
     const teto     = +faixa.value;
     const casaPreco = !teto || (+c.dataset.preco) <= teto;
-    const mostra   = casaNome && casaAmb && casaPreco;
+    const casaTipos = !tiposPedidos.length || tiposPedidos.some(x => (c.dataset.tipo || "").split(" ").includes(x));
+    const mostra   = casaNome && casaAmb && casaPreco && casaTipos;
     c.hidden = !mostra;
     if (mostra) visiveis++;
   });
@@ -524,14 +527,15 @@ function aplica() {
   vazio.hidden = visiveis > 0;
   conta.textContent = visiveis === 0 ? ""
     : visiveis === 1 ? "1 peça" : visiveis + " peças";
-  if (visiveis > 0 && (termo || amb !== "todos" || +faixa.value)) {
+  if (visiveis > 0 && (termo || amb !== "todos" || +faixa.value || tiposPedidos.length)) {
     conta.textContent += " de " + cards.length;
   }
 }
 
 [busca, categ, ordem, faixa].forEach(e => e.addEventListener("input", aplica));
+categ.addEventListener("input", () => { tiposPedidos = []; });
 document.getElementById("limpar").onclick = () => {
-  busca.value = ""; categ.value = "todos"; faixa.value = "0"; aplica(); busca.focus();
+  busca.value = ""; categ.value = "todos"; faixa.value = "0"; tiposPedidos = []; aplica(); busca.focus();
 };
 
 /* o menu pede um tipo (produtos/?tipo=mesa-posta); link antigo pede um cômodo
@@ -540,6 +544,8 @@ const qs = new URLSearchParams(location.search);
 const pedido = qs.get("tipo") ? "tipo:" + qs.get("tipo")
              : qs.get("amb")  ? "amb:"  + qs.get("amb") : "";
 if (pedido && [...categ.options].some(o => o.value === pedido)) categ.value = pedido;
+
+tiposPedidos = (qs.get("tipos") || "").split(",").map(x => x.trim()).filter(Boolean);
 
 /* produtos/?ate=99 abre a lista só com as peças de até R$ 99 (os blocos
    "Presentes até R$ …" da home usam isto); combina com ?tipo= */
