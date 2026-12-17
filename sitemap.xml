@@ -721,12 +721,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://casadafilo.com.br/produtos/pote-de-vidro-hermetico-retangular-com-tampa-de-bambu-600ml.html</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://casadafilo.com.br/produtos/jarra-vidro-frigo-1-litro.html</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -1232,6 +1226,12 @@
   </url>
   <url>
     <loc>https://casadafilo.com.br/produtos/jogo-de-6-tacas-de-vidro-diamond-incolor.html</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://casadafilo.com.br/produtos/pote-de-vidro-hermetico-retangular-com-tampa-de-bambu-600ml.html</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
