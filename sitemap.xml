@@ -883,12 +883,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://casadafilo.com.br/produtos/coqueteleira-boston-820-ml-em-inox.html</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://casadafilo.com.br/produtos/frigideira-antiaderente-ceramica-24-cm-azul.html</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -907,19 +901,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://casadafilo.com.br/produtos/acucareiro-de-inox-com-colher-220-ml.html</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://casadafilo.com.br/produtos/panela-de-pressao-4-2-l-verde-acinzentado-com-alcas-amadeiradas.html</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casadafilo.com.br/produtos/acucareiro-de-inox-com-colher-420-ml.html</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -950,6 +932,12 @@
   </url>
   <url>
     <loc>https://casadafilo.com.br/produtos/cafeteira-italiana-milao-300-ml-cor-sortida.html</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://casadafilo.com.br/produtos/garrafa-termica-roma-1-litro-com-bico-direcionador.html</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -998,12 +986,6 @@
   </url>
   <url>
     <loc>https://casadafilo.com.br/produtos/carrinho-organizador-2-prateleiras-com-rodinhas.html</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casadafilo.com.br/produtos/organizador-giratorio-360-2-andares-preto.html</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1231,7 +1213,19 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://casadafilo.com.br/produtos/pote-de-vidro-hermetico-retangular-com-tampa-de-bambu-600ml.html</loc>
+    <loc>https://casadafilo.com.br/produtos/coqueteleira-boston-820-ml-em-inox.html</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://casadafilo.com.br/produtos/acucareiro-de-inox-com-colher-420-ml.html</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://casadafilo.com.br/produtos/organizador-giratorio-360-2-andares-preto.html</loc>
     <lastmod>2026-10-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
